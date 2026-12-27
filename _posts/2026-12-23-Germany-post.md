@@ -34,25 +34,27 @@ published: true
 
 
 슈트트가르트 벤츠박물관    
+![benz](/assets/images/benz.jpg) 
 
 
 슈투트가르트 마리팀 호텔  
-
+![maritim](/assets/images/maritim.jpg) 
 
 슈투트가르트 포르세박물관  
-
+![porsche](/assets/images/porsche.jpg) 
 
 칼스루에 공대 KIT 연구소  
 
 
 하이델베르그 대학 구시가지  
+![bismarck](/assets/images/bismarck.jpg) 
 
-
-하이델베르그 아틀란틱 호텔  
+하이델베르그 아틀란틱 호텔
+![atlantic](/assets/images/atlantic.jpg) 
 
 
 하이델베르그 고성  
-
+![oldcastle](/assets/images/oldcastle.jpg) 
 
 프랑크푸르트 공항  
 
