@@ -38,7 +38,7 @@ published: true
 
 
 슈투트가르트 마리팀 호텔  
-![maritim](/assets/images/maritim.jpg) 
+![maritim](/assets/images/martim.jpg) 
 
 슈투트가르트 포르세박물관  
 ![porsche](/assets/images/porsche.jpg) 
