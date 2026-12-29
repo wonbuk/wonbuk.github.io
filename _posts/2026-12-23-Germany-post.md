@@ -62,7 +62,9 @@ published: true
 파울러너 햄과 소세지 감자  
 연어튀김  
 소세지 감자 학센  
-피자 파스타 감자  
+피자 파스타 감자(L'OSTERIA)     
+![schnitzel](/assets/images/schnitzel.jpg) 
+
 김치찌게  
 슈니첼  
 ![schnitzel](/assets/images/schnitzel.jpg) 
