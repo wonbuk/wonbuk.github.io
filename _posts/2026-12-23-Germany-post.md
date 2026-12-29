@@ -65,6 +65,8 @@ published: true
 피자 파스타 감자  
 김치찌게  
 슈니첼  
+![schnitzel](/assets/images/schnitzel.jpg) 
+
 연어스테이크 이탈리안해산물  
 한스버거  
 소고기 스테이크  
