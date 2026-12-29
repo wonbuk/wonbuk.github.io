@@ -63,7 +63,7 @@ published: true
 연어튀김  
 소세지 감자 학센  
 피자 파스타 감자(L'OSTERIA)     
-![schnitzel](/assets/images/schnitzel.jpg) 
+![pizza](/assets/images/pizza.jpg) 
 
 김치찌게  
 슈니첼  
